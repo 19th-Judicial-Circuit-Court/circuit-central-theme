@@ -77,7 +77,7 @@
       "destructive-muted": "oklch(0.3 0.08 22)",
       "destructive-muted-foreground": "oklch(0.86 0.08 18)",
       "border": "oklch(0.313 0.049 267.5)",
-      "input": "oklch(0.5 0.05 267)",
+      "input": "oklch(0.56 0.05 267)",
       "ring": "oklch(0.705 0.128 267.7)",
       "highlight": "oklch(0.818 0.157 82.3)",
       "highlight-foreground": "oklch(0.248 0.051 85.9)",

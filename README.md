@@ -7,7 +7,7 @@ The shared shadcn theme for Circuit Central apps: navy with a sunflower highligh
 From an app's `frontend` folder, with the release tag:
 
 ```
-bunx shadcn add https://raw.githubusercontent.com/19th-Judicial-Circuit-Court/circuit-central-theme/v0.2.1/courthouse.json
+bunx shadcn add https://raw.githubusercontent.com/19th-Judicial-Circuit-Court/circuit-central-theme/v0.2.2/courthouse.json
 ```
 
 Rerun it with a newer tag to update.
